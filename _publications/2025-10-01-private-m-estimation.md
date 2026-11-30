@@ -1,11 +1,11 @@
 ---
-title: "Private Statistical Inference for M-Estimation via the Exponential Mechanism"
+title: "Private Confidence Regions for M-Estimation via Exponential Mechanism Asymptotics"
 authors: "Yu Wei Chen, Young Hyun Cho and Jordan Awan"
 collection: publications
-category: inprep
+category: preprints
 permalink: /publication/private-statistical-inference-m-estimation/
 date: 2025-10-01
 pub_status: "inprogress"
-venue: "Manuscript in Preparation"
+venue: "Under Review"
 citation: "Yu Wei Chen, Young Hyun Cho and Jordan Awan"
 ---
