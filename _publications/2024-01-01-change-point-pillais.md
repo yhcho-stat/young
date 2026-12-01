@@ -2,7 +2,7 @@
 title: "Change point detection in high dimensional covariance matrix using Pillai’s statistics"
 authors: "Seonghun Cho, Minsup Shin, Young Hyun Cho, and Johan Lim"
 collection: publications
-category: preprints
+category: published
 permalink: /publication/change-point-pillais-statistics/
 date: 2025-01-01
 pub_status: "published"
